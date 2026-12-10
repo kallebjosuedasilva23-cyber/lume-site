@@ -1,0 +1,194 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand & Semantic Colors (Stitch Lume Design System) */
+  --color-accent: #D97706;
+
+  --color-light-primary: #00454C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F5E66;
+  --color-light-on-primary-container: #92D5DE;
+  --color-light-secondary: #904D00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FE932C;
+  --color-light-on-secondary-container: #663500;
+  --color-light-tertiary: #5F330F;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #7B4924;
+  --color-light-on-tertiary-container: #FFBC8F;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F8FAFA;
+  --color-light-on-background: #191C1D;
+  --color-light-surface: #F8FAFA;
+  --color-light-surface-dim: #D8DADB;
+  --color-light-surface-bright: #F8FAFA;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F4F4;
+  --color-light-surface-container: #ECEEEE;
+  --color-light-surface-container-high: #E6E8E9;
+  --color-light-surface-container-highest: #E1E3E3;
+  --color-light-on-surface: #191C1D;
+  --color-light-surface-variant: #DBE4E6;
+  --color-light-on-surface-variant: #3F484A;
+  --color-light-outline: #6F797A;
+  --color-light-outline-variant: #BFC8CA;
+  --color-light-inverse-surface: #2E3131;
+  --color-light-inverse-on-surface: #EFF1F1;
+  --color-light-inverse-primary: #8FD1DA;
+
+  --color-dark-primary: #8FD1DA;
+  --color-dark-on-primary: #00363C;
+  --color-dark-primary-container: #0F5E66;
+  --color-dark-on-primary-container: #92D5DE;
+  --color-dark-secondary: #FFB77D;
+  --color-dark-on-secondary: #4D2600;
+  --color-dark-secondary-container: #D97707;
+  --color-dark-on-secondary-container: #3C1C00;
+  --color-dark-tertiary: #FCB889;
+  --color-dark-on-tertiary: #4E2503;
+  --color-dark-tertiary-container: #7B4924;
+  --color-dark-on-tertiary-container: #FFBC8F;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #111414;
+  --color-dark-on-background: #E1E3E3;
+  --color-dark-surface: #111414;
+  --color-dark-surface-dim: #111414;
+  --color-dark-surface-bright: #363A3A;
+  --color-dark-surface-container-lowest: #0B0F0F;
+  --color-dark-surface-container-low: #191C1D;
+  --color-dark-surface-container: #1D2021;
+  --color-dark-surface-container-high: #272B2B;
+  --color-dark-surface-container-highest: #323536;
+  --color-dark-on-surface: #E1E3E3;
+  --color-dark-surface-variant: #3F484A;
+  --color-dark-on-surface-variant: #BFC8CA;
+  --color-dark-outline: #899294;
+  --color-dark-outline-variant: #3F484A;
+  --color-dark-inverse-surface: #E1E3E3;
+  --color-dark-inverse-on-surface: #2E3131;
+  --color-dark-inverse-primary: #1F6870;
+
+  /* Fonts */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "Geologica", sans-serif;
+  --font-body: "Geologica", sans-serif;
+  --font-label: "Geologica", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  /* Spacing tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  /* Radius tokens */
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  /* Typography scale */
+  --text-display-lg: 44px;
+  --text-display-lg--line-height: 50px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.4px;
+  --text-display-lg-mobile--font-weight: 600;
+
+  --text-headline-lg: 34px;
+  --text-headline-lg--line-height: 40px;
+  --text-headline-lg--letter-spacing: -0.3px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: -0.15px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 24px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 500;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.3px;
+  --text-label-sm--font-weight: 500;
+
+  /* Transition tokens */
+  --duration-state-change: 120ms;
+  --duration-surface-enter: 240ms;
+  --duration-surface-exit: 160ms;
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

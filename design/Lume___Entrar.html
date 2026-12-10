@@ -1,0 +1,267 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lume — Entrar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fac216a41d7ac038===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'light-primary': '#00454C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F5E66',
+        'light-on-primary-container': '#92D5DE',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#5F330F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7B4924',
+        'light-on-tertiary-container': '#FFBC8F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAFA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F8FAFA',
+        'light-surface-dim': '#D8DADB',
+        'light-surface-bright': '#F8FAFA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F4',
+        'light-surface-container': '#ECEEEE',
+        'light-surface-container-high': '#E6E8E9',
+        'light-surface-container-highest': '#E1E3E3',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DBE4E6',
+        'light-on-surface-variant': '#3F484A',
+        'light-outline': '#6F797A',
+        'light-outline-variant': '#BFC8CA',
+        'light-inverse-surface': '#2E3131',
+        'light-inverse-on-surface': '#EFF1F1',
+        'light-inverse-primary': '#8FD1DA',
+        'dark-primary': '#8FD1DA',
+        'dark-on-primary': '#00363C',
+        'dark-primary-container': '#0F5E66',
+        'dark-on-primary-container': '#92D5DE',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FCB889',
+        'dark-on-tertiary': '#4E2503',
+        'dark-tertiary-container': '#7B4924',
+        'dark-on-tertiary-container': '#FFBC8F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111414',
+        'dark-on-background': '#E1E3E3',
+        'dark-surface': '#111414',
+        'dark-surface-dim': '#111414',
+        'dark-surface-bright': '#363A3A',
+        'dark-surface-container-lowest': '#0B0F0F',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#272B2B',
+        'dark-surface-container-highest': '#323536',
+        'dark-on-surface': '#E1E3E3',
+        'dark-surface-variant': '#3F484A',
+        'dark-on-surface-variant': '#BFC8CA',
+        'dark-outline': '#899294',
+        'dark-outline-variant': '#3F484A',
+        'dark-inverse-surface': '#E1E3E3',
+        'dark-inverse-on-surface': '#2E3131',
+        'dark-inverse-primary': '#1F6870',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Geologica"', 'sans-serif'],
+        'body': ['"Geologica"', 'sans-serif'],
+        'label': ['"Geologica"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Geologica:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface-container-lowest">
+
+    <!-- Upper tinted welcome zone -->
+    <header class="bg-light-surface-container-low border-b border-light-outline-variant px-page-margin pt-gutter-xl pb-gutter-xl flex flex-col gap-gutter-lg">
+      <!-- Brand mark -->
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary text-light-on-primary" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3L14.4 9.6L21 12L14.4 14.4L12 21L9.6 14.4L3 12L9.6 9.6L12 3Z" fill="currentColor"></path>
+            </svg>
+          </span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Lume</span>
+        </div>
+        <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant border border-light-outline-variant bg-light-surface-container-lowest rounded px-gutter-sm py-gutter-xs">
+          Assistente pessoal
+        </span>
+      </div>
+
+      <!-- Editorial headline -->
+      <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-surface text-balance">
+          Seu agente pessoal para criar, planejar e resolver.
+        </h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+          Peça um formulário, organize tarefas ou tire dúvidas em segundos.
+        </p>
+      </div>
+
+      <!-- Conversational preview card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0 mt-gutter-xs" aria-hidden="true">person</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+            “Crie um formulário de inscrição para o encontro de sexta.”
+          </p>
+        </div>
+        <div class="pt-gutter-sm border-t border-light-outline-variant flex items-start gap-gutter-sm">
+          <span class="inline-block w-2 h-2 rounded-full bg-accent shrink-0 mt-gutter-sm" aria-hidden="true"></span>
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Pronto — 4 campos configurados e link de resposta gerado.
+            </p>
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">Nome · E-mail · Horário · Confirmação</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </header>
+
+    <!-- Lower crisp auth surface -->
+    <main class="flex-1 bg-light-surface-container-lowest px-page-margin pt-gutter-xl pb-gutter-lg flex flex-col justify-between gap-gutter-xl">
+      <section class="flex flex-col gap-gutter-md" aria-labelledby="auth-heading">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="auth-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+            Entre para começar
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Escolha sua conta preferida para acessar seu assistente.
+          </p>
+        </div>
+
+        <!-- Social auth buttons -->
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- Continue with Apple -->
+          <a id="btn-apple" href="../painel-principal/PainelPrincipal.html" data-component-id="button-apple" data-component-type="button" data-component-variant="with-icon" class="w-full min-h-[48px] inline-flex items-center justify-center gap-gutter-sm bg-light-inverse-surface text-light-inverse-on-surface hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 active:opacity-80 transition-opacity duration-state-change ease-state-change rounded-md px-gutter-lg py-gutter-md font-body text-label-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"></path>
+            </svg>
+            <span data-design-text-token="label-lg">Continuar com Apple</span>
+          </a>
+
+          <!-- Continue with Google -->
+          <a id="btn-google" href="../painel-principal/PainelPrincipal.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full min-h-[48px] inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 active:bg-light-surface-container transition-colors duration-state-change ease-state-change rounded-md px-gutter-lg py-gutter-md font-body text-label-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"></path>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"></path>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"></path>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"></path>
+            </svg>
+            <span data-design-text-token="label-lg">Continuar com Google</span>
+          </a>
+        </div>
+
+        <!-- Divider -->
+        <div class="flex items-center gap-gutter-md py-gutter-xs">
+          <div class="h-px flex-1 bg-light-outline-variant"></div>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">ou</span>
+          <div class="h-px flex-1 bg-light-outline-variant"></div>
+        </div>
+
+        <!-- Email form -->
+        <form id="email-form" action="../painel-principal/PainelPrincipal.html" class="flex flex-col gap-gutter-sm">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-full flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Seu e-mail</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-title-lg text-light-on-surface-variant absolute left-gutter-md pointer-events-none">mail</span>
+              <input id="email-input" type="email" placeholder="voce@exemplo.com.br" inputmode="email" required class="w-full bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary rounded-md pl-10 pr-gutter-md py-gutter-sm font-body text-body-md transition-colors duration-state-change ease-state-change">
+            </div>
+          </label>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full min-h-[44px] inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change rounded-md px-gutter-lg py-gutter-sm font-body text-label-lg">
+            <span data-design-text-token="label-lg">Entrar com e-mail</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Footer -->
+      <footer class="pt-gutter-md border-t border-light-outline-variant">
+        <p data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant text-center text-pretty">
+          Ao continuar, você concorda com os
+          <a href="#termos" class="text-light-primary underline underline-offset-2">Termos de Uso</a>
+          e a
+          <a href="#privacidade" class="text-light-primary underline underline-offset-2">Política de Privacidade</a>.
+        </p>
+      </footer>
+    </main>
+
+  </div>
+
+
+</body></html>
